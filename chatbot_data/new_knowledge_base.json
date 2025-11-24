@@ -1,0 +1,2065 @@
+{
+    "commodities": {
+        "abaca manila hemp raw": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "anise badian coriander cumin caraway fennel and juniper berries raw": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "apples": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "apricots": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "areca nuts": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "artichokes": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "asparagus": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "avocados": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "bananas": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "barley": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "beans dry": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "beer of barley malted": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "bees": {
+            "units": [
+                "no"
+            ],
+            "elements": [
+                "stocks"
+            ]
+        },
+        "beeswax": {
+            "units": [
+                "hg",
+                "tonnes",
+                "no"
+            ],
+            "elements": [
+                "yield",
+                "production",
+                "prod popultn"
+            ]
+        },
+        "broad beans and horse beans green": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "butter of cow milk": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "buttermilk dry": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "cabbages": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "camels": {
+            "units": [
+                "head"
+            ],
+            "elements": [
+                "stocks"
+            ]
+        },
+        "carrots and turnips": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "cashew nuts in shell": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "cassava fresh": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "castor oil seeds": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "cattle": {
+            "units": [
+                "head"
+            ],
+            "elements": [
+                "stocks"
+            ]
+        },
+        "cattle fat unrendered": {
+            "units": [
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "cauliflowers and broccoli": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "cheese from whole cow milk": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "chestnuts in shell": {
+            "units": [
+                "ha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "production"
+            ]
+        },
+        "chick peas dry": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "chickens": {
+            "units": [
+                "1000 head"
+            ],
+            "elements": [
+                "stocks"
+            ]
+        },
+        "chillies and peppers dry capsicum spp pimenta spp raw": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "chillies and peppers green capsicum spp and pimenta spp": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "cloves whole stems raw": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "coconut oil": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "coconuts in shell": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "coffee green": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "cotton lint ginned": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "cotton seed": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "cottonseed oil": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "cow peas dry": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "cream fresh": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "cucumbers and gherkins": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "dates": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "edible offal of cattle fresh chilled or frozen": {
+            "units": [
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "edible offal of goat fresh chilled or frozen": {
+            "units": [
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "edible offal of pigs fresh chilled or frozen": {
+            "units": [
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "edible offal of sheep fresh chilled or frozen": {
+            "units": [
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "edible offals of camels and other camelids fresh chilled or frozen": {
+            "units": [
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "edible roots and tubers with high starch or inulin content nec fresh": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "fat of camels": {
+            "units": [
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "fat of pigs": {
+            "units": [
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "game meat fresh chilled or frozen": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "ghee from cow milk": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "ginger raw": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "goat fat unrendered": {
+            "units": [
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "goats": {
+            "units": [
+                "head"
+            ],
+            "elements": [
+                "stocks"
+            ]
+        },
+        "green garlic": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "green tea not fermented black tea fermented and partly fermented tea": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "groundnuts excluding shelled": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "hen eggs in shell fresh": {
+            "units": [
+                "100mgan",
+                "noan",
+                "tonnes",
+                "1000 no",
+                "1000 head"
+            ],
+            "elements": [
+                "yield",
+                "production",
+                "laying"
+            ]
+        },
+        "horses": {
+            "units": [
+                "head"
+            ],
+            "elements": [
+                "stocks"
+            ]
+        },
+        "leeks and other alliaceous vegetables": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "lemons and limes": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "lentils dry": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "lettuce and chicory": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "linseed": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "maize corn": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "mangoes guavas and mangosteens": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "margarine and shortening": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "meat of camels fresh or chilled": {
+            "units": [
+                "hgan",
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "yieldcarcass weight",
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "meat of cattle with the bone fresh or chilled": {
+            "units": [
+                "hgan",
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "yieldcarcass weight",
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "meat of chickens fresh or chilled": {
+            "units": [
+                "01gan",
+                "tonnes",
+                "1000 head"
+            ],
+            "elements": [
+                "yieldcarcass weight",
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "meat of goat fresh or chilled": {
+            "units": [
+                "hgan",
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "yieldcarcass weight",
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "meat of pig with the bone fresh or chilled": {
+            "units": [
+                "hgan",
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "yieldcarcass weight",
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "meat of rabbits and hares fresh or chilled": {
+            "units": [
+                "01gan",
+                "tonnes",
+                "1000 head"
+            ],
+            "elements": [
+                "yieldcarcass weight",
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "meat of sheep fresh or chilled": {
+            "units": [
+                "hgan",
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "yieldcarcass weight",
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "millet": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "molasses": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "mushrooms and truffles": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "natural honey": {
+            "units": [
+                "hg",
+                "tonnes",
+                "no"
+            ],
+            "elements": [
+                "yield",
+                "production",
+                "prod popultn"
+            ]
+        },
+        "nutmeg mace cardamoms raw": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "oats": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "oil of linseed": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "oil of maize": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "okra": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "onions and shallots dry excluding dehydrated": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "oranges": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "other beans green": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "other berries and fruits of the genus vaccinium nec": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "other citrus fruit nec": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "other fruits nec": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "other nuts excluding wild edible nuts and groundnuts in shell nec": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "other oil seeds nec": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "other pulses nec": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "other stimulant spice and aromatic crops nec": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "other tropical fruits nec": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "other vegetables fresh nec": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "papayas": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "peaches and nectarines": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "pears": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "peas green": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "pepper piper spp raw": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "pig fat rendered": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "pigeon peas dry": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "pineapples": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "plantains and cooking bananas": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "plums and sloes": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "pomelos and grapefruits": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "potatoes": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "pyrethrum dried flowers": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "rabbits and hares": {
+            "units": [
+                "1000 head"
+            ],
+            "elements": [
+                "stocks"
+            ]
+        },
+        "raw cane or beet sugar centrifugal only": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "raw hides and skins of cattle": {
+            "units": [
+                "hgan",
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "yield",
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "raw hides and skins of goats or kids": {
+            "units": [
+                "hgan",
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "yield",
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "raw hides and skins of sheep or lambs": {
+            "units": [
+                "hgan",
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "yield",
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "raw milk of camel": {
+            "units": [
+                "hgan",
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "yield",
+                "production",
+                "milk animals"
+            ]
+        },
+        "raw milk of cattle": {
+            "units": [
+                "hgan",
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "yield",
+                "production",
+                "milk animals"
+            ]
+        },
+        "raw milk of goats": {
+            "units": [
+                "hgan",
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "yield",
+                "production",
+                "milk animals"
+            ]
+        },
+        "raw milk of sheep": {
+            "units": [
+                "hgan",
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "yield",
+                "production",
+                "milk animals"
+            ]
+        },
+        "rice": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "seed cotton unginned": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "sesame seed": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "sheep": {
+            "units": [
+                "head"
+            ],
+            "elements": [
+                "stocks"
+            ]
+        },
+        "sheep fat unrendered": {
+            "units": [
+                "tonnes",
+                "head"
+            ],
+            "elements": [
+                "production",
+                "producing animalsslaughtered"
+            ]
+        },
+        "shorn wool greasy including fleecewashed shorn wool": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "sisal raw": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "skim milk and whey powder": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "skim milk of cows": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "sorghum": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "soya beans": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "spinach": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "strawberries": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "sugar cane": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "sunflower seed": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "sunflowerseed oil crude": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "sweet potatoes": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "swine  pigs": {
+            "units": [
+                "head"
+            ],
+            "elements": [
+                "stocks"
+            ]
+        },
+        "tallow": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "tangerines mandarins clementines": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "tea leaves": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "tomatoes": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "unmanufactured tobacco": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "vanilla raw": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "watermelons": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "wheat": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        },
+        "whey dry": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "whole milk powder": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "whole milk condensed": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "whole milk evaporated": {
+            "units": [
+                "tonnes"
+            ],
+            "elements": [
+                "production"
+            ]
+        },
+        "yams": {
+            "units": [
+                "ha",
+                "hgha",
+                "tonnes"
+            ],
+            "elements": [
+                "area harvested",
+                "yield",
+                "production"
+            ]
+        }
+    },
+    "average_historical_prices": {
+        "alestes (dried)": 158.33333333333334,
+        "amaranthus (terere)": 37.74097440376358,
+        "anchovies": 160.65657708333333,
+        "anchovies (dried)": 237.0,
+        "anchovies (fresh)": 157.5,
+        "anchovies (fried)": 70.0,
+        "apples": 223.10003472480716,
+        "apples (green)": 202.4205,
+        "apples (red)": 200.4548,
+        "arrow root": 88.79685157699382,
+        "avocado": 30.137083478024458,
+        "avocado (fuerte)": 39.55792537313433,
+        "avocado (hass)": 43.49314285714286,
+        "avocado (local)": 31.877471014492752,
+        "banana": 26.193879166666665,
+        "banana (cooking)": 44.09641969528906,
+        "banana (cooking/plantain)": 27.60557614322354,
+        "banana (plantain)": 55.11501382513661,
+        "banana (ripe)": 46.77684893582165,
+        "banana (ripening)": 50.069996497868544,
+        "barbus (dried)": 245.0,
+        "barracuda (kasumba)": 195.93736666666666,
+        "barracuda (kasumba) (dried)": 180.0,
+        "barracuda (kasumba) (fresh)": 191.5833,
+        "barracuda (kasumba) (fried)": 150.0,
+        "beans (canadian wonder)": 89.20200340043145,
+        "beans (dolichos-njahi)": 108.3983703787232,
+        "beans (mixed)": 89.12968499409646,
+        "beans (mwezi moja)": 81.95578114288871,
+        "beans (mwitemania)": 78.1581466270606,
+        "beans (yellow bean)": 114.63484833893459,
+        "beans (yellow-green)": 164.38629011710714,
+        "beans red haricot (wairimu)": 98.24948295894507,
+        "beans rosecoco (nyayo)": 86.93242628097309,
+        "black bass": 265.8333333333333,
+        "black bass (dried)": 170.0,
+        "black bass (fresh)": 583.33325,
+        "black nightshade (managu/ osuga)": 49.78847031023857,
+        "broccoli": 101.78712585451177,
+        "butternuts": 56.73038636657308,
+        "cabbages": 21.519742913868793,
+        "camel": 63774.49147134207,
+        "camel (gabra/redille)": 48254.82541666667,
+        "camel (somali)": 59815.03052857143,
+        "camel (turkana)": 40914.67614285714,
+        "camel hide": 60.7,
+        "camel meat": 406.97799999999995,
+        "camel milk (at collection point)": 123.6764705882353,
+        "camel milk (processed)": 66.16666666666667,
+        "capsicums": 58.36967884269556,
+        "carrots": 36.22698619505204,
+        "cassava chips (dry)": 58.29958936571652,
+        "cassava fresh": 33.65793852124618,
+        "cat fish (african butter)": 121.37350549450548,
+        "cat fish (african butter, dried)": 260.0,
+        "cat fish (african butter, fresh)": 137.58928571428572,
+        "cat fish (african butter, frozen/chilled)": 180.0,
+        "cat fish (african butter, smoked)": 180.0,
+        "cat fish (mkizi/fume)": 299.78518778280545,
+        "cat fish (mkizi/fume) (chilled)": 303.75,
+        "cat fish (mkizi/fume) (dried)": 381.25,
+        "cat fish (mkizi/fume) (fresh)": 182.67441860465115,
+        "cat fish (mkizi/fume) (frozen)": 200.0,
+        "cat fish (mkizi/fume) (headless and gutted)": 339.1844347826087,
+        "cat fish (mkizi/fume) (smoked)": 246.41294444444443,
+        "cattle": 58271.65417669038,
+        "cattle (ayrshire)": 40372.38791666667,
+        "cattle (boran)": 39431.2585,
+        "cattle (exotic)": 35683.696,
+        "cattle (freasian)": 41438.92667441861,
+        "cattle (guernsey)": 36306.25,
+        "cattle (mixed)": 31245.509863636365,
+        "cattle (other)": 27305.837238095242,
+        "cattle (sahiwal)": 41824.43758730159,
+        "cattle (somali spotted)": 30683.331444444444,
+        "cattle (zebu)": 30408.228653679653,
+        "cattle hide": 38.368571022727274,
+        "cauliflower": 78.8823951585131,
+        "chicken": 872.2244958135395,
+        "chicken (broiler)": 536.2971947368421,
+        "chicken (improved kienyeji)": 651.4233788300835,
+        "chicken (indigenous)": 624.4924384164223,
+        "chicken (layers)": 499.99835,
+        "chillies": 82.47533293496372,
+        "coconut": 102.33700833333333,
+        "coconut oil": 84.48424750000001,
+        "common carp": 162.96875,
+        "common carp (dried)": 202.91666666666666,
+        "common carp (fresh)": 274.28027272727275,
+        "common carp (fried)": 200.0,
+        "common carp (smoked)": 220.0,
+        "coriander (dhania)": 83.2737903671671,
+        "cotton": 50.0,
+        "courgette": 69.52717716657111,
+        "cow milk (at collection point)": 67.38761232641022,
+        "cow milk (processed)": 109.17040135327635,
+        "cowpea leaves (kunde)": 41.846943963818966,
+        "cowpeas": 82.63159715129194,
+        "cucumber": 59.10515922081886,
+        "cuttlefish": 186.5666,
+        "cuttlefish (dried)": 240.0,
+        "donkey": 10747.649474508922,
+        "dry maize": 58.82771845979056,
+        "dry onions": 109.90879226222518,
+        "dry peas": 177.51814785495404,
+        "duck": 935.4099037819799,
+        "duck (black swedish)": 617.8405526315789,
+        "duck (khaki campbell)": 1562.5,
+        "duck (muscovy)": 700.0,
+        "duck (pekin)": 1775.0,
+        "egg plant (brinjals)": 44.967010620194515,
+        "eggs": 341.89033289816166,
+        "eggs (exotic/grade)": 317.1176727605119,
+        "eggs (indigenous /kenyeji)": 379.61696226415097,
+        "ethiopian kales -kanzira": 47.44270853923854,
+        "fertilizer": 115.2311254572301,
+        "fertilizer (can)": 56.049848249027235,
+        "fertilizer (dap)": 75.0959224489796,
+        "fertilizer (npk)": 65.877043715847,
+        "finger millet": 82.0590174633883,
+        "fish maws": 100.2575,
+        "fish oil": 341.60183333333333,
+        "fish scales": 122.43567965367966,
+        "french beans": 70.03293257085019,
+        "fresh peas": 96.75272912784702,
+        "fresh water shrimp": 110.65131481481481,
+        "fresh water shrimp (dried)": 111.2,
+        "fresh water shrimp (fresh)": 365.0,
+        "garlic": 314.09863989883473,
+        "ginger": 145.38198428581876,
+        "goat": 12233.01444004598,
+        "goat (dairy goats)": 6088.415690140844,
+        "goat (east african goat)": 4804.712554252199,
+        "goat (galla)": 6125.016158590309,
+        "goat (mixed)": 4915.483989247312,
+        "goat milk (at collection point)": 78.22223333333332,
+        "goat milk (processed)": 85.75,
+        "goat skin": 51.480608333333336,
+        "goatfishes": 207.5701703703704,
+        "goatfishes (fresh)": 200.0,
+        "goatfishes (frozen/chilled)": 400.0,
+        "golden (deep-sea) crabs kaa": 250.0,
+        "golden (deep-sea) crabs kaa (dried)": 250.83333333333334,
+        "golden (deep-sea) crabs kaa (fresh)": 290.0,
+        "grapes": 283.10527747391944,
+        "grapes (black-dark)": 217.36896296296297,
+        "grapes (red)": 338.19354838709677,
+        "grapes (white)": 270.0,
+        "green grams": 105.03867306200108,
+        "green grams (hybrid/ polished)": 111.56280632411067,
+        "green grams (local-special)": 105.65289566929134,
+        "green grams (makueni)": 115.82472,
+        "green maize": 31.082917452202874,
+        "groundnuts": 137.0583899923157,
+        "groundnuts (large brown)": 146.62324999999998,
+        "groundnuts (small red)": 147.13015359477123,
+        "groupers": 248.3135714285714,
+        "groupers (dried)": 400.0,
+        "groupers (fresh)": 375.0,
+        "grunt (taamamba/kora)": 196.15993939393942,
+        "grunt (taamamba/kora) (dried)": 353.3333333333333,
+        "grunt (taamamba/kora) (fresh)": 437.85714285714283,
+        "halfbeaks": 155.78703703703704,
+        "halfbeaks (dried)": 280.0,
+        "halfbeaks (fresh)": 100.0,
+        "haplochromis": 159.98948737373738,
+        "haplochromis (dried)": 187.5,
+        "haplochromis (fresh)": 113.63636363636364,
+        "haplochromis (smoked)": 100.0,
+        "hide (camel)": 97.66666666666667,
+        "hide (cattle)": 35.596028042328044,
+        "honey": 595.7712840501791,
+        "honey (crude)": 488.2431392405063,
+        "honey (processed)": 613.2072407407408,
+        "indigenous crotolaria (mito/miro)": 56.55584017546388,
+        "irish potato (red)": 41.82731557397668,
+        "irish potato (white)": 42.26003837401951,
+        "jacks/trevallies (kolekole)": 238.03222023809525,
+        "jacks/trevallies (kolekole) (fresh)": 253.83936363636366,
+        "jacks/trevallies (kolekole) (frozen/chilled)": 425.0,
+        "jobfish": 144.79166666666669,
+        "jobfish (dried)": 200.0,
+        "jobfish (fresh)": 180.0,
+        "jute plant (murenda)": 57.72853201156727,
+        "kales/sukuma wiki": 27.577534790942156,
+        "kingfish (nguru)": 301.8622244444444,
+        "kingfish (nguru) (dried)": 300.4166666666667,
+        "kingfish (nguru) (fresh)": 367.135375,
+        "kingfish (nguru) (frozen/chilled)": 312.037,
+        "labeo": 119.87183333333333,
+        "labeo (fresh)": 2000.0,
+        "lemons": 39.03087446592381,
+        "lentils": 214.37154174550304,
+        "lettuce": 73.26193081176733,
+        "limes": 78.86259411260863,
+        "lobster (kamba mawe)": 2280.192282967033,
+        "lobster (kamba mawe) (dried)": 309.7776666666667,
+        "lobster (kamba mawe) (fried)": 800.0,
+        "lobster (kamba mawe) (live)": 2520.0,
+        "macademia seed": 114.30914093406594,
+        "mackerel": 173.09994102564102,
+        "mackerel (fresh)": 131.38888888888889,
+        "mackerel (frozen/chilled)": 180.0,
+        "maize bran": 31.131177521008404,
+        "maize flour": 76.51573471958292,
+        "maize, grain, dry": 36.67129420840953,
+        "maize, grain, popcorn": 127.9156,
+        "maize, yellow grain, dry": 34.90353846153846,
+        "mangoes": 40.53798861105905,
+        "mangoes (apple)": 38.067410404624276,
+        "mangoes (haden)": 60.4,
+        "mangoes (improved)": 47.82023969072165,
+        "mangoes (kent)": 37.853846153846156,
+        "mangoes (local)": 18.87957008386621,
+        "mangoes (ngowe)": 44.8724405968876,
+        "mangoes (sensation)": 14.0,
+        "mangoes (tommy atkins)": 35.582142857142856,
+        "mangoes (van dyke)": 41.6665,
+        "marlins": 195.0,
+        "marlins (dried)": 260.0,
+        "marlins (fresh)": 295.0,
+        "meat (beef)": 415.59761464608533,
+        "meat (broiler chicken)": 434.59866575091576,
+        "meat (camel)": 341.03572481113656,
+        "meat (chevon)": 503.43623825412146,
+        "meat (indigenous chicken)": 505.7871495960435,
+        "meat (mutton)": 487.27993136319697,
+        "meat (pork)": 391.0974496388803,
+        "meat (rabbit)": 360.0,
+        "milk (camel, at collection point)": 62.21892301777171,
+        "milk (camel, processed)": 79.59619883040936,
+        "milk (cow, at collection point": 54.41640381151416,
+        "milk (cow, processed)": 89.49668065940712,
+        "milk (goat, at collection point)": 87.29458858858858,
+        "milk (goat, processed)": 80.82624206349207,
+        "mixed beans": 130.22400029799917,
+        "mixed demersal": 150.78597222222223,
+        "mixed demersal (dried)": 147.0,
+        "mixed demersal (fresh)": 190.0,
+        "mixed pelagics": 171.15743055555555,
+        "mixed pelagics (fresh)": 236.66666666666666,
+        "mormyrus": 204.74329166666666,
+        "mormyrus (dried)": 150.0,
+        "mud crabs": 326.63264285714286,
+        "mud crabs (dried)": 247.5,
+        "mud crabs (fresh)": 272.63883333333337,
+        "mullets (fumi)": 162.5734126984127,
+        "mullets (fumi) (dried)": 233.3975,
+        "mullets (fumi) (fresh)": 97.77766666666666,
+        "mullets (fumi) (frozen/chilled)": 200.0,
+        "nderema- vine spinach": 41.70121520044883,
+        "needlefishes": 179.83284391534391,
+        "needlefishes (fresh)": 158.33333333333334,
+        "nile perch": 327.93635137976116,
+        "nile perch (chilled)": 263.8272727272727,
+        "nile perch (fillet)": 412.2627647058823,
+        "nile perch (fresh)": 271.45680808080806,
+        "nile perch (fried)": 359.7819565217392,
+        "nile perch (frozen)": 323.33325,
+        "nile perch (frozen/chilled)": 250.0,
+        "nile perch (headless and gutted)": 309.0318823529412,
+        "nile perch (smoked)": 340.3954545454545,
+        "nile perch skins": 249.5226111111111,
+        "njugu mawe": 225.61728886446886,
+        "octopus (pweza)": 280.8721111111111,
+        "octopus (pweza) (dried)": 248.125,
+        "octopus (pweza) (fresh)": 258.9394545454545,
+        "okra (lady's fingers or gumbo)": 112.99832672031076,
+        "omena": 258.6733614165388,
+        "omena (chilled)": 139.09791666666666,
+        "omena (dried)": 183.81814775160598,
+        "omena (fresh)": 146.36879591836734,
+        "omena (fried)": 270.275,
+        "onions, dry": 74.10463846838495,
+        "onions, spring": 26.834546274940504,
+        "oranges": 40.85736434969062,
+        "other fresh water": 371.77777777777777,
+        "other fresh water (dried)": 345.30833333333334,
+        "other fresh water (fresh)": 208.20839999999998,
+        "oysters": 77.08333333333333,
+        "oysters (dried)": 280.0,
+        "paddy": 123.78400594594594,
+        "parrotfishes (pono)": 177.45321845238095,
+        "parrotfishes (pono) (dried)": 200.0,
+        "parrotfishes (pono) (fresh)": 335.0,
+        "parrotfishes (pono) (frozen/chilled)": 400.0,
+        "passion fruits": 87.58984080342185,
+        "pasta": 117.92414285714285,
+        "pawpaw": 40.81120903235304,
+        "pearl rush millet": 76.12245051137255,
+        "peas, dry": 134.03642042933208,
+        "peas, fresh": 73.03082367051961,
+        "pepino melon": 68.13342531555998,
+        "pigeon peas": 108.10270349946454,
+        "pigs": 24324.074055555553,
+        "pineapples": 63.74689542007887,
+        "prawns": 314.3562026143791,
+        "prawns (dried)": 265.375,
+        "prawns (fresh)": 698.4721666666668,
+        "protopterus": 236.6521923076923,
+        "protopterus (chilled)": 187.5,
+        "protopterus (dried)": 126.0,
+        "protopterus (fresh)": 188.90529166666667,
+        "protopterus (headless and gutted)": 266.6,
+        "pumpkin": 49.43582915286429,
+        "pumpkin leaves": 41.3116365069404,
+        "queenfish (pandu)": 156.73226923076922,
+        "rabbit": 1143.316182051282,
+        "rabbitfish (tafi/tasi)": 240.1221574074074,
+        "rabbitfish (tafi/tasi) (fresh)": 248.20507692307694,
+        "rayfish": 152.3398318452381,
+        "rayfish (dried)": 160.0,
+        "rayfish (fresh)": 166.66666666666666,
+        "rayfish (fried)": 120.0,
+        "rice": 113.16982510784537,
+        "rice (aromatic-pishori)": 107.81569005847953,
+        "rice (imported eac)": 87.92771739130436,
+        "rice (imported other)": 87.59747368421051,
+        "rice (imported pakistani)": 89.92548484848486,
+        "rice (imported)": 92.6590909090909,
+        "rice (non aromatic - sindano)": 91.79366386554622,
+        "rice (pishori)": 106.68842691415313,
+        "rice (sindano)": 92.95395107033639,
+        "rockcode (tewa)": 230.0146785714286,
+        "sailfishes": 203.3335,
+        "sailfishes (fresh)": 450.0,
+        "sardines": 229.90610185185184,
+        "sardines (dried)": 294.3464285714286,
+        "sardines (fresh)": 320.0,
+        "sardines (frozen/chilled)": 235.0,
+        "scavengers (changu/tangu)": 238.94772749999998,
+        "scavengers (changu/tangu) (fresh)": 268.1667,
+        "scavengers (changu/tangu) (frozen/chilled)": 350.0,
+        "sharks": 427.6036827651515,
+        "sharks (chilled)": 296.0,
+        "sharks (dried)": 282.604125,
+        "sharks (fresh)": 241.25,
+        "sharks (frozen/chilled)": 280.0,
+        "sheep": 10579.4658254562,
+        "sheep (blackhead persian)": 4660.988306763285,
+        "sheep (broiler)": 3000.0,
+        "sheep (dairy goats)": 3150.0,
+        "sheep (dorper)": 6069.42185,
+        "sheep (hampshire down)": 4818.75,
+        "sheep (merino)": 5667.340631578948,
+        "sheep (red maasai)": 4195.764083044983,
+        "sheep (romney marsh)": 3017.5,
+        "sheep (somali)": 4093.7907999999998,
+        "sheep (wool sheep)": 5122.058823529412,
+        "sheep skin": 82.15645784313726,
+        "skin (goat)": 54.736091374269,
+        "skin (sheep)": 105.11588313918757,
+        "snappers (tazanda)": 210.62606944444443,
+        "snappers (tazanda) (chilled)": 180.0,
+        "snappers (tazanda) (dried)": 90.0,
+        "snappers (tazanda) (fresh)": 258.05555555555554,
+        "snappers (tazanda) (frozen/chilled)": 325.0,
+        "sorghum": 45.33618307679288,
+        "sorghum (red)": 63.45700192198069,
+        "sorghum (white)": 62.23989010988,
+        "soybean oil": 142.35338888888887,
+        "spaghetti": 197.49541666666664,
+        "spider flower (saga)": 58.51399265768096,
+        "spinach": 38.79705946986893,
+        "spring onions": 81.79646229378895,
+        "squid (ngisi)": 180.24448090277778,
+        "squid (ngisi) (dried)": 622.25,
+        "squid (ngisi) (fresh)": 416.66650000000004,
+        "sunflower cake": 40.0,
+        "sunflower oil": 332.83,
+        "sunflower seeds": 87.70833333333333,
+        "surgeonfishes": 150.75891666666666,
+        "surgeonfishes (fresh)": 108.33333333333333,
+        "sweet potato": 42.04880465880479,
+        "swordfishes": 303.0,
+        "swordfishes (dried)": 240.0,
+        "swordfishes (fresh)": 300.0,
+        "swordfishes (frozen/chilled)": 346.875,
+        "synodontis": 128.92666666666665,
+        "synodontis (dried)": 118.0,
+        "synodontis (fresh)": 81.15384615384616,
+        "synodontis (smoked)": 95.6255,
+        "tangerine (sandara)": 64.62043015100662,
+        "tea": 54538.125,
+        "thorn melon": 49.5342455430726,
+        "threadfin breams": 134.625,
+        "tilapia": 325.1347844933984,
+        "tilapia (chilled)": 291.5666470588235,
+        "tilapia (dried)": 343.7849444444444,
+        "tilapia (fresh)": 312.8782857142857,
+        "tilapia (fried)": 380.4385597014925,
+        "tilapia (frozen/chilled)": 326.6666666666667,
+        "tilapia (headless and gutted)": 275.0,
+        "tilapia (smoked)": 377.945,
+        "tomatoes": 66.22992199315662,
+        "tree tomato": 86.44499293606565,
+        "trout": 360.0,
+        "trout (fresh)": 250.0,
+        "tuna": 228.57040598290598,
+        "tuna (dried)": 220.0,
+        "tuna (fresh)": 291.0416666666667,
+        "tuna (frozen/chilled)": 292.5,
+        "water melon": 47.520715817311135,
+        "wheat": 54.32065060762402,
+        "wheat bran": 32.89166877104377,
+        "wheat flour": 81.5924128056628,
+        "wheat flour (210 atta mark 1)": 68.75625,
+        "wheat flour (210 home baking flour)": 67.7975,
+        "wheat flour (ajab fortified home baking flour)": 65.32355102040816,
+        "wheat flour (ajab fortified mandazi flour)": 67.49142857142857,
+        "wheat flour (ajab fortified self raising)": 70.8,
+        "wheat flour (chapati afya)": 69.15,
+        "wheat flour (dola atta mark 1)": 72.7,
+        "wheat flour (dola premium all purpose)": 62.85625,
+        "wheat flour (elliots all purpose home baking flour)": 68.125,
+        "wheat flour (exe all purpose fortified wheat flour)": 66.4,
+        "wheat flour (exe atta mark 1)": 81.35,
+        "wheat flour (exe brown bread)": 40.0,
+        "wheat flour (exe chapati fortified wheat flour)": 70.07333333333332,
+        "wheat flour (exe mandazi fortified wheat flour)": 60.0,
+        "wheat flour (exe self raising)": 60.0,
+        "wheat flour (golden all purpose)": 78.125,
+        "wheat flour (kifaru all purpose home baking flour)": 55.28340000000001,
+        "wheat flour (mama home baking flour)": 70.8,
+        "wheat flour (ndovu all purpose home baking flour)": 64.47427272727272,
+        "wheat flour (nutra meal atta mark 1)": 60.0,
+        "wheat flour (pembe all purpose home baking flour)": 73.0,
+        "wheat flour (pembe home baking)": 63.699999999999996,
+        "wheat flour (soko all purpose home baking flour)": 68.2375,
+        "wheat flour (soko atta mark 1)": 58.75,
+        "wheat flour (tropicana home baking flour)": 66.26666666666667,
+        "wolf herrings": 134.25002777777777,
+        "wolf herrings (dried)": 220.0,
+        "wolf herrings (fresh)": 350.0,
+        "yam": 89.49551460725415
+    }
+}

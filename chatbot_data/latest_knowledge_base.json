@@ -1,0 +1,4482 @@
+{
+    "Bananas": {
+        "average_monthly_price": [
+            {
+                "Item": "Bananas",
+                "year": 2018,
+                "month": 1,
+                "price": 10.0
+            },
+            {
+                "Item": "Bananas",
+                "year": 2020,
+                "month": 8,
+                "price": 8.0
+            },
+            {
+                "Item": "Bananas",
+                "year": 2021,
+                "month": 1,
+                "price": 11.666
+            },
+            {
+                "Item": "Bananas",
+                "year": 2021,
+                "month": 2,
+                "price": 14.454545454545455
+            },
+            {
+                "Item": "Bananas",
+                "year": 2021,
+                "month": 3,
+                "price": 11.306666666666667
+            },
+            {
+                "Item": "Bananas",
+                "year": 2021,
+                "month": 4,
+                "price": 12.521578947368422
+            },
+            {
+                "Item": "Bananas",
+                "year": 2021,
+                "month": 5,
+                "price": 13.620833333333334
+            },
+            {
+                "Item": "Bananas",
+                "year": 2021,
+                "month": 6,
+                "price": 12.481
+            },
+            {
+                "Item": "Bananas",
+                "year": 2021,
+                "month": 7,
+                "price": 10.139999999999999
+            },
+            {
+                "Item": "Bananas",
+                "year": 2021,
+                "month": 8,
+                "price": 13.04529411764706
+            },
+            {
+                "Item": "Bananas",
+                "year": 2021,
+                "month": 9,
+                "price": 11.41923076923077
+            },
+            {
+                "Item": "Bananas",
+                "year": 2021,
+                "month": 10,
+                "price": 10.5675
+            },
+            {
+                "Item": "Bananas",
+                "year": 2021,
+                "month": 11,
+                "price": 10.346153846153847
+            },
+            {
+                "Item": "Bananas",
+                "year": 2021,
+                "month": 12,
+                "price": 8.966000000000001
+            }
+        ],
+        "total_annual_production": [
+            {
+                "Item": "Bananas",
+                "Year": 2018,
+                "Value": 1681316.8,
+                "production_change": null
+            },
+            {
+                "Item": "Bananas",
+                "Year": 2020,
+                "Value": 2186209.7,
+                "production_change": 504892.90000000014
+            },
+            {
+                "Item": "Bananas",
+                "Year": 2021,
+                "Value": 359419597.46,
+                "production_change": 357233387.76
+            }
+        ],
+        "price_volatility": [
+            {
+                "Item": "Bananas",
+                "year": 2018,
+                "price_std_dev": 0.0
+            },
+            {
+                "Item": "Bananas",
+                "year": 2020,
+                "price_std_dev": 0.0
+            },
+            {
+                "Item": "Bananas",
+                "year": 2021,
+                "price_std_dev": 5.769852076066461
+            }
+        ],
+        "annual_production_change": [
+            {
+                "Year": 2018,
+                "production_change": null
+            },
+            {
+                "Year": 2020,
+                "production_change": 504892.90000000014
+            },
+            {
+                "Year": 2021,
+                "production_change": 357233387.76
+            }
+        ]
+    },
+    "Beans, dry": {
+        "average_monthly_price": [
+            {
+                "Item": "Beans, dry",
+                "year": 2006,
+                "month": 1,
+                "price": 2428.3333333333335
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2006,
+                "month": 2,
+                "price": 3575.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2006,
+                "month": 3,
+                "price": 3532.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2006,
+                "month": 4,
+                "price": 4317.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2006,
+                "month": 5,
+                "price": 2297.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2006,
+                "month": 6,
+                "price": 2269.3125
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2006,
+                "month": 7,
+                "price": 1955.25
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2006,
+                "month": 8,
+                "price": 2096.15
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2006,
+                "month": 9,
+                "price": 2911.9375
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2006,
+                "month": 10,
+                "price": 2400.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2006,
+                "month": 11,
+                "price": 2345.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2006,
+                "month": 12,
+                "price": 2975.9375
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2007,
+                "month": 1,
+                "price": 2218.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2007,
+                "month": 2,
+                "price": 2921.3333333333335
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2007,
+                "month": 3,
+                "price": 3105.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2007,
+                "month": 4,
+                "price": 3222.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2007,
+                "month": 5,
+                "price": 2389.31
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2007,
+                "month": 6,
+                "price": 2941.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2007,
+                "month": 7,
+                "price": 3098.29
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2007,
+                "month": 8,
+                "price": 3232.935
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2007,
+                "month": 9,
+                "price": 2347.625
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2007,
+                "month": 10,
+                "price": 35.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2007,
+                "month": 11,
+                "price": 2572.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2007,
+                "month": 12,
+                "price": 2437.6666666666665
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2008,
+                "month": 1,
+                "price": 2832.17
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2008,
+                "month": 2,
+                "price": 2580.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2008,
+                "month": 3,
+                "price": 3280.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2008,
+                "month": 4,
+                "price": 3651.213333333333
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2008,
+                "month": 5,
+                "price": 4079.972
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2008,
+                "month": 6,
+                "price": 4946.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2008,
+                "month": 7,
+                "price": 3579.275
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2008,
+                "month": 8,
+                "price": 3384.1175000000003
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2008,
+                "month": 9,
+                "price": 3361.25
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2008,
+                "month": 10,
+                "price": 2440.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2008,
+                "month": 11,
+                "price": 4525.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2008,
+                "month": 12,
+                "price": 2233.75
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2009,
+                "month": 1,
+                "price": 3827.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2009,
+                "month": 2,
+                "price": 3993.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2009,
+                "month": 3,
+                "price": 3134.3333333333335
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2009,
+                "month": 4,
+                "price": 4138.4
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2009,
+                "month": 5,
+                "price": 3957.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2009,
+                "month": 6,
+                "price": 3676.4
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2009,
+                "month": 7,
+                "price": 4500.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2009,
+                "month": 8,
+                "price": 3700.8
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2009,
+                "month": 9,
+                "price": 4889.666666666667
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2009,
+                "month": 10,
+                "price": 3432.6666666666665
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2009,
+                "month": 11,
+                "price": 3276.6666666666665
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2009,
+                "month": 12,
+                "price": 2418.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2010,
+                "month": 1,
+                "price": 3217.3333333333335
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2010,
+                "month": 2,
+                "price": 2149.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2010,
+                "month": 3,
+                "price": 4707.5824999999995
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2010,
+                "month": 4,
+                "price": 3280.6666666666665
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2010,
+                "month": 5,
+                "price": 3618.45
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2010,
+                "month": 6,
+                "price": 3142.25
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2010,
+                "month": 7,
+                "price": 3629.6666666666665
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2010,
+                "month": 8,
+                "price": 3245.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2010,
+                "month": 9,
+                "price": 3302.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2010,
+                "month": 10,
+                "price": 2997.6666666666665
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2010,
+                "month": 11,
+                "price": 4430.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2010,
+                "month": 12,
+                "price": 3264.25
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2011,
+                "month": 1,
+                "price": 3449.75
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2011,
+                "month": 2,
+                "price": 5027.25
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2011,
+                "month": 3,
+                "price": 4356.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2011,
+                "month": 4,
+                "price": 6774.333333333333
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2011,
+                "month": 5,
+                "price": 7507.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2011,
+                "month": 6,
+                "price": 5742.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2011,
+                "month": 7,
+                "price": 7020.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2011,
+                "month": 8,
+                "price": 6372.666666666667
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2011,
+                "month": 9,
+                "price": 4863.75
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2011,
+                "month": 10,
+                "price": 77.47
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2011,
+                "month": 11,
+                "price": 3224.765
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2011,
+                "month": 12,
+                "price": 4527.854
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2012,
+                "month": 1,
+                "price": 4528.4
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2012,
+                "month": 2,
+                "price": 72.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2012,
+                "month": 3,
+                "price": 3898.1033333333335
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2012,
+                "month": 4,
+                "price": 5302.47
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2012,
+                "month": 5,
+                "price": 6045.572
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2012,
+                "month": 6,
+                "price": 6735.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2012,
+                "month": 7,
+                "price": 5775.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2012,
+                "month": 8,
+                "price": 5595.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2012,
+                "month": 9,
+                "price": 6200.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2012,
+                "month": 10,
+                "price": 6236.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2012,
+                "month": 12,
+                "price": 5510.75
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2013,
+                "month": 1,
+                "price": 4557.666666666667
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2013,
+                "month": 2,
+                "price": 5236.333333333333
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2013,
+                "month": 3,
+                "price": 4944.75
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2013,
+                "month": 4,
+                "price": 4928.666666666667
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2013,
+                "month": 5,
+                "price": 5463.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2013,
+                "month": 6,
+                "price": 4583.25
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2013,
+                "month": 7,
+                "price": 2891.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2013,
+                "month": 8,
+                "price": 6522.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2013,
+                "month": 9,
+                "price": 6881.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2013,
+                "month": 10,
+                "price": 6694.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2013,
+                "month": 11,
+                "price": 5085.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2013,
+                "month": 12,
+                "price": 73.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2014,
+                "month": 1,
+                "price": 4653.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2014,
+                "month": 2,
+                "price": 6431.333333333333
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2014,
+                "month": 3,
+                "price": 7226.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2014,
+                "month": 4,
+                "price": 5310.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2014,
+                "month": 5,
+                "price": 5910.6
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2014,
+                "month": 6,
+                "price": 3907.3333333333335
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2014,
+                "month": 7,
+                "price": 2556.355
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2014,
+                "month": 8,
+                "price": 4741.7699999999995
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2014,
+                "month": 9,
+                "price": 4124.833333333333
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2014,
+                "month": 10,
+                "price": 4717.816666666667
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2014,
+                "month": 11,
+                "price": 4354.4175000000005
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2014,
+                "month": 12,
+                "price": 4655.333333333333
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2015,
+                "month": 1,
+                "price": 3747.7714285714283
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2015,
+                "month": 2,
+                "price": 2924.08
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2015,
+                "month": 3,
+                "price": 2879.3285714285716
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2015,
+                "month": 4,
+                "price": 4327.6
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2015,
+                "month": 5,
+                "price": 4412.142857142857
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2015,
+                "month": 6,
+                "price": 3021.1428571428573
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2015,
+                "month": 7,
+                "price": 4964.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2015,
+                "month": 8,
+                "price": 4216.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2015,
+                "month": 9,
+                "price": 2428.9
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2015,
+                "month": 10,
+                "price": 4387.25
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2015,
+                "month": 11,
+                "price": 3013.95875
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2015,
+                "month": 12,
+                "price": 3664.581428571428
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2016,
+                "month": 1,
+                "price": 3648.714285714286
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2016,
+                "month": 2,
+                "price": 3839.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2016,
+                "month": 3,
+                "price": 3930.634
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2016,
+                "month": 4,
+                "price": 8325.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2016,
+                "month": 5,
+                "price": 4044.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2016,
+                "month": 6,
+                "price": 6601.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2016,
+                "month": 7,
+                "price": 1549.4
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2016,
+                "month": 8,
+                "price": 4603.1900000000005
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2016,
+                "month": 9,
+                "price": 3693.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2016,
+                "month": 10,
+                "price": 3248.6666666666665
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2016,
+                "month": 11,
+                "price": 4060.4166666666665
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2016,
+                "month": 12,
+                "price": 3407.25
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2017,
+                "month": 1,
+                "price": 4376.8
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2017,
+                "month": 2,
+                "price": 5978.083333333333
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2017,
+                "month": 3,
+                "price": 4975.200000000001
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2017,
+                "month": 4,
+                "price": 5557.799999999999
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2017,
+                "month": 5,
+                "price": 2923.82
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2017,
+                "month": 6,
+                "price": 3069.0499999999997
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2017,
+                "month": 7,
+                "price": 4686.537499999999
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2017,
+                "month": 8,
+                "price": 4997.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2017,
+                "month": 9,
+                "price": 1821.95
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2017,
+                "month": 10,
+                "price": 3773.185
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2017,
+                "month": 11,
+                "price": 3993.0714285714284
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2017,
+                "month": 12,
+                "price": 3639.5916666666662
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2018,
+                "month": 1,
+                "price": 3958.9555555555557
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2018,
+                "month": 2,
+                "price": 4666.833333333333
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2018,
+                "month": 3,
+                "price": 3897.3799999999997
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2018,
+                "month": 4,
+                "price": 3288.314285714286
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2018,
+                "month": 5,
+                "price": 5133.214285714285
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2018,
+                "month": 6,
+                "price": 4231.841666666666
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2018,
+                "month": 7,
+                "price": 3485.7285714285717
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2018,
+                "month": 8,
+                "price": 2900.77875
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2018,
+                "month": 9,
+                "price": 3423.2833333333333
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2018,
+                "month": 10,
+                "price": 3380.95
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2018,
+                "month": 11,
+                "price": 4657.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2018,
+                "month": 12,
+                "price": 3609.8928571428573
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2019,
+                "month": 1,
+                "price": 2955.1666666666665
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2019,
+                "month": 2,
+                "price": 2782.4375
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2019,
+                "month": 3,
+                "price": 4743.833333333333
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2019,
+                "month": 4,
+                "price": 4552.135714285714
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2019,
+                "month": 5,
+                "price": 4713.75
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2019,
+                "month": 6,
+                "price": 103.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2019,
+                "month": 7,
+                "price": 5687.166666666667
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2019,
+                "month": 8,
+                "price": 4256.825
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2019,
+                "month": 9,
+                "price": 3331.5
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2019,
+                "month": 10,
+                "price": 4056.8166666666666
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2019,
+                "month": 11,
+                "price": 2040.3
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2019,
+                "month": 12,
+                "price": 2102.3250000000003
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2020,
+                "month": 1,
+                "price": 3718.875
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2020,
+                "month": 2,
+                "price": 5009.8
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2020,
+                "month": 3,
+                "price": 9083.333333333334
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2020,
+                "month": 5,
+                "price": 101.64999999999999
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2020,
+                "month": 6,
+                "price": 113.45
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2020,
+                "month": 7,
+                "price": 110.86666666666666
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2020,
+                "month": 8,
+                "price": 108.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2020,
+                "month": 9,
+                "price": 101.625
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2020,
+                "month": 10,
+                "price": 101.63333333333334
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2020,
+                "month": 11,
+                "price": 94.0
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2020,
+                "month": 12,
+                "price": 104.14999999999999
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2021,
+                "month": 1,
+                "price": 96.48857142857143
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2021,
+                "month": 2,
+                "price": 112.15599999999999
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2021,
+                "month": 3,
+                "price": 101.65799999999999
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2021,
+                "month": 4,
+                "price": 104.72380952380954
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2021,
+                "month": 5,
+                "price": 103.226875
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2021,
+                "month": 6,
+                "price": 110.31722222222223
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2021,
+                "month": 7,
+                "price": 103.6875
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2021,
+                "month": 8,
+                "price": 105.96263157894737
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2021,
+                "month": 9,
+                "price": 107.906875
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2021,
+                "month": 10,
+                "price": 105.055
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2021,
+                "month": 11,
+                "price": 113.3407142857143
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2021,
+                "month": 12,
+                "price": 110.65727272727273
+            }
+        ],
+        "total_annual_production": [
+            {
+                "Item": "Beans, dry",
+                "Year": 2006,
+                "Value": 58236292.0,
+                "production_change": null
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2007,
+                "Value": 48687310.0,
+                "production_change": -9548982.0
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2008,
+                "Value": 33709590.0,
+                "production_change": -14977720.0
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2009,
+                "Value": 60098304.0,
+                "production_change": 26388714.0
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2010,
+                "Value": 45596922.0,
+                "production_change": -14501382.0
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2011,
+                "Value": 59939408.0,
+                "production_change": 14342486.0
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2012,
+                "Value": 57279868.0,
+                "production_change": -2659540.0
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2013,
+                "Value": 63164150.0,
+                "production_change": 5884282.0
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2014,
+                "Value": 70318626.0,
+                "production_change": 7154476.0
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2015,
+                "Value": 147097336.0,
+                "production_change": 76778710.0
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2016,
+                "Value": 114365100.0,
+                "production_change": -32732236.0
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2017,
+                "Value": 130040505.0,
+                "production_change": 15675405.0
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2018,
+                "Value": 153617508.0,
+                "production_change": 23577003.0
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2019,
+                "Value": 126227530.0,
+                "production_change": -27389978.0
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2020,
+                "Value": 61722293.44,
+                "production_change": -64505236.56
+            },
+            {
+                "Item": "Beans, dry",
+                "Year": 2021,
+                "Value": 328152256.0,
+                "production_change": 266429962.56
+            }
+        ],
+        "price_volatility": [
+            {
+                "Item": "Beans, dry",
+                "year": 2006,
+                "price_std_dev": 1251.4341888617896
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2007,
+                "price_std_dev": 1208.9641009073414
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2008,
+                "price_std_dev": 2108.9060989822015
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2009,
+                "price_std_dev": 2127.752265386444
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2010,
+                "price_std_dev": 1863.5691308488667
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2011,
+                "price_std_dev": 2580.1054441241863
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2012,
+                "price_std_dev": 2332.363756443649
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2013,
+                "price_std_dev": 2749.34493606614
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2014,
+                "price_std_dev": 2905.3087556689534
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2015,
+                "price_std_dev": 3269.1101063834267
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2016,
+                "price_std_dev": 3224.161583399776
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2017,
+                "price_std_dev": 3813.038177982879
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2018,
+                "price_std_dev": 3321.0225779637067
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2019,
+                "price_std_dev": 4026.256635338863
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2020,
+                "price_std_dev": 3732.841795419291
+            },
+            {
+                "Item": "Beans, dry",
+                "year": 2021,
+                "price_std_dev": 13.260380102410348
+            }
+        ],
+        "annual_production_change": [
+            {
+                "Year": 2006,
+                "production_change":   null
+            },
+            {
+                "Year": 2007,
+                "production_change": -9548982.0
+            },
+            {
+                "Year": 2008,
+                "production_change": -14977720.0
+            },
+            {
+                "Year": 2009,
+                "production_change": 26388714.0
+            },
+            {
+                "Year": 2010,
+                "production_change": -14501382.0
+            },
+            {
+                "Year": 2011,
+                "production_change": 14342486.0
+            },
+            {
+                "Year": 2012,
+                "production_change": -2659540.0
+            },
+            {
+                "Year": 2013,
+                "production_change": 5884282.0
+            },
+            {
+                "Year": 2014,
+                "production_change": 7154476.0
+            },
+            {
+                "Year": 2015,
+                "production_change": 76778710.0
+            },
+            {
+                "Year": 2016,
+                "production_change": -32732236.0
+            },
+            {
+                "Year": 2017,
+                "production_change": 15675405.0
+            },
+            {
+                "Year": 2018,
+                "production_change": 23577003.0
+            },
+            {
+                "Year": 2019,
+                "production_change": -27389978.0
+            },
+            {
+                "Year": 2020,
+                "production_change": -64505236.56
+            },
+            {
+                "Year": 2021,
+                "production_change": 266429962.56
+            }
+        ]
+    },
+    "Potatoes": {
+        "average_monthly_price": [
+            {
+                "Item": "Potatoes",
+                "year": 2006,
+                "month": 1,
+                "price": 869.25
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2006,
+                "month": 2,
+                "price": 1259.6233333333334
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2006,
+                "month": 3,
+                "price": 1872.91
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2006,
+                "month": 4,
+                "price": 1649.995
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2006,
+                "month": 5,
+                "price": 1157.52
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2006,
+                "month": 6,
+                "price": 632.6066666666667
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2006,
+                "month": 7,
+                "price": 394.435
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2006,
+                "month": 8,
+                "price": 468.51
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2006,
+                "month": 9,
+                "price": 459.51
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2006,
+                "month": 10,
+                "price": 658.88
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2006,
+                "month": 11,
+                "price": 736.11
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2006,
+                "month": 12,
+                "price": 824.6233333333333
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2007,
+                "month": 1,
+                "price": 1126.595
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2007,
+                "month": 2,
+                "price": 1014.91
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2007,
+                "month": 4,
+                "price": 830.6
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2007,
+                "month": 5,
+                "price": 1119.04
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2007,
+                "month": 6,
+                "price": 666.66
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2007,
+                "month": 8,
+                "price": 864.1133333333332
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2007,
+                "month": 9,
+                "price": 662.38
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2007,
+                "month": 10,
+                "price": 1194.44
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2007,
+                "month": 11,
+                "price": 1153.765
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2007,
+                "month": 12,
+                "price": 1039.27
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2008,
+                "month": 1,
+                "price": 1309.84
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2008,
+                "month": 2,
+                "price": 711.11
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2008,
+                "month": 3,
+                "price": 1194.4350000000002
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2008,
+                "month": 4,
+                "price": 1339.7250000000001
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2008,
+                "month": 5,
+                "price": 1361.105
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2008,
+                "month": 6,
+                "price": 1277.8266666666668
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2008,
+                "month": 7,
+                "price": 932.6225
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2008,
+                "month": 8,
+                "price": 1081.46
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2008,
+                "month": 9,
+                "price": 929.62
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2008,
+                "month": 10,
+                "price": 973.3399999999998
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2008,
+                "month": 11,
+                "price": 1265.9675
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2008,
+                "month": 12,
+                "price": 1206.7866666666666
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2009,
+                "month": 1,
+                "price": 1187.4950000000001
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2009,
+                "month": 2,
+                "price": 1362.9833333333333
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2009,
+                "month": 3,
+                "price": 1729.16
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2009,
+                "month": 4,
+                "price": 2111.7233333333334
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2009,
+                "month": 5,
+                "price": 2262.4033333333336
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2009,
+                "month": 6,
+                "price": 1642.59
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2009,
+                "month": 7,
+                "price": 858.5166666666667
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2009,
+                "month": 8,
+                "price": 1326.66
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2009,
+                "month": 9,
+                "price": 1119.9950000000001
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2009,
+                "month": 10,
+                "price": 1631.11
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2009,
+                "month": 11,
+                "price": 1720.5466666666666
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2009,
+                "month": 12,
+                "price": 1484.4366666666667
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2010,
+                "month": 1,
+                "price": 1200.1799999999998
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2010,
+                "month": 2,
+                "price": 926.4733333333334
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2010,
+                "month": 3,
+                "price": 934.7199999999999
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2010,
+                "month": 4,
+                "price": 962.4900000000001
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2010,
+                "month": 5,
+                "price": 1065.1799999999998
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2010,
+                "month": 6,
+                "price": 1399.72
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2010,
+                "month": 7,
+                "price": 1303.325
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2010,
+                "month": 8,
+                "price": 1685.1799999999998
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2010,
+                "month": 9,
+                "price": 1630.83
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2010,
+                "month": 10,
+                "price": 1518.6050000000002
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2010,
+                "month": 11,
+                "price": 1722.21
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2011,
+                "month": 1,
+                "price": 1533.3266666666668
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2011,
+                "month": 2,
+                "price": 1870.2749999999999
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2011,
+                "month": 3,
+                "price": 2049.715
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2011,
+                "month": 4,
+                "price": 2225.8250000000003
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2011,
+                "month": 5,
+                "price": 2606.94
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2011,
+                "month": 6,
+                "price": 1477.7699999999998
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2011,
+                "month": 7,
+                "price": 1875.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2011,
+                "month": 8,
+                "price": 1141.6633333333334
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2011,
+                "month": 9,
+                "price": 1531.66
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2011,
+                "month": 10,
+                "price": 1791.6575
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2011,
+                "month": 11,
+                "price": 2305.5449999999996
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2011,
+                "month": 12,
+                "price": 2101.8433333333332
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2012,
+                "month": 1,
+                "price": 1819.2533333333333
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2012,
+                "month": 2,
+                "price": 2020.825
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2012,
+                "month": 3,
+                "price": 1555.55
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2012,
+                "month": 4,
+                "price": 2493.326666666667
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2012,
+                "month": 5,
+                "price": 2583.3250000000003
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2012,
+                "month": 6,
+                "price": 2293.5133333333333
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2012,
+                "month": 7,
+                "price": 1888.88
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2012,
+                "month": 8,
+                "price": 1699.995
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2012,
+                "month": 10,
+                "price": 2107.77
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2012,
+                "month": 11,
+                "price": 2716.6566666666668
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2012,
+                "month": 12,
+                "price": 2016.1033333333335
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2013,
+                "month": 1,
+                "price": 1552.2150000000001
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2013,
+                "month": 2,
+                "price": 1723.1433333333332
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2013,
+                "month": 3,
+                "price": 1986.3850000000002
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2013,
+                "month": 4,
+                "price": 1584.9933333333333
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2013,
+                "month": 5,
+                "price": 1742.3999999999999
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2013,
+                "month": 6,
+                "price": 1765.7333333333333
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2013,
+                "month": 7,
+                "price": 2009.155
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2013,
+                "month": 8,
+                "price": 1865.2700000000002
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2013,
+                "month": 9,
+                "price": 1781.4733333333334
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2013,
+                "month": 10,
+                "price": 1944.43
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2013,
+                "month": 11,
+                "price": 1798.1466666666665
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2013,
+                "month": 12,
+                "price": 1939.7150000000001
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2014,
+                "month": 1,
+                "price": 1696.9375
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2014,
+                "month": 2,
+                "price": 1744.25
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2014,
+                "month": 3,
+                "price": 1913.7700000000002
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2014,
+                "month": 4,
+                "price": 2139.1600000000003
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2014,
+                "month": 5,
+                "price": 2318.6075
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2014,
+                "month": 6,
+                "price": 1883.1433333333334
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2014,
+                "month": 7,
+                "price": 1634.9166666666667
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2014,
+                "month": 8,
+                "price": 1902.7699999999998
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2014,
+                "month": 9,
+                "price": 1781.6633333333332
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2014,
+                "month": 10,
+                "price": 1520.32
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2014,
+                "month": 11,
+                "price": 2024.53
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2014,
+                "month": 12,
+                "price": 1469.045
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2015,
+                "month": 1,
+                "price": 1598.885
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2015,
+                "month": 2,
+                "price": 1486.29
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2015,
+                "month": 3,
+                "price": 1444.09
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2015,
+                "month": 4,
+                "price": 1793.0266666666666
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2015,
+                "month": 5,
+                "price": 1707.8733333333332
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2015,
+                "month": 6,
+                "price": 1534.0900000000001
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2015,
+                "month": 7,
+                "price": 795.4499999999999
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2015,
+                "month": 8,
+                "price": 1600.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2015,
+                "month": 9,
+                "price": 2130.8333333333335
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2015,
+                "month": 10,
+                "price": 3012.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2015,
+                "month": 11,
+                "price": 2930.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2015,
+                "month": 12,
+                "price": 2711.5
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2016,
+                "month": 1,
+                "price": 2454.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2016,
+                "month": 2,
+                "price": 2135.75
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2016,
+                "month": 3,
+                "price": 2659.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2016,
+                "month": 4,
+                "price": 2730.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2016,
+                "month": 5,
+                "price": 2282.5
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2016,
+                "month": 6,
+                "price": 1421.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2016,
+                "month": 7,
+                "price": 3220.52
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2016,
+                "month": 8,
+                "price": 3290.67
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2016,
+                "month": 9,
+                "price": 2584.3333333333335
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2016,
+                "month": 10,
+                "price": 2436.5
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2016,
+                "month": 11,
+                "price": 2750.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2016,
+                "month": 12,
+                "price": 3075.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2017,
+                "month": 1,
+                "price": 2520.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2017,
+                "month": 2,
+                "price": 2378.125
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2017,
+                "month": 3,
+                "price": 2468.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2017,
+                "month": 4,
+                "price": 3241.4600000000005
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2017,
+                "month": 5,
+                "price": 2971.5
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2017,
+                "month": 6,
+                "price": 2926.6666666666665
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2017,
+                "month": 7,
+                "price": 1746.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2017,
+                "month": 8,
+                "price": 1906.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2017,
+                "month": 9,
+                "price": 1816.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2017,
+                "month": 10,
+                "price": 1781.4574999999998
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2017,
+                "month": 11,
+                "price": 2095.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2017,
+                "month": 12,
+                "price": 2325.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2018,
+                "month": 1,
+                "price": 1515.5
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2018,
+                "month": 2,
+                "price": 2063.3333333333335
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2018,
+                "month": 3,
+                "price": 2501.4575
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2018,
+                "month": 4,
+                "price": 3563.75
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2018,
+                "month": 5,
+                "price": 1970.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2018,
+                "month": 6,
+                "price": 1397.5
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2018,
+                "month": 7,
+                "price": 2323.75
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2018,
+                "month": 8,
+                "price": 3110.8325
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2018,
+                "month": 9,
+                "price": 3727.5
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2018,
+                "month": 10,
+                "price": 2427.9166666666665
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2018,
+                "month": 11,
+                "price": 2806.6666666666665
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2018,
+                "month": 12,
+                "price": 1900.8333333333333
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2019,
+                "month": 1,
+                "price": 1569.6666666666667
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2019,
+                "month": 2,
+                "price": 1773.1666666666667
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2019,
+                "month": 3,
+                "price": 2050.25
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2019,
+                "month": 4,
+                "price": 2729.375
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2019,
+                "month": 5,
+                "price": 3840.6666666666665
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2019,
+                "month": 6,
+                "price": 2897.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2019,
+                "month": 7,
+                "price": 1874.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2019,
+                "month": 8,
+                "price": 2015.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2019,
+                "month": 9,
+                "price": 2050.0
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2019,
+                "month": 10,
+                "price": 2437.6666666666665
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2019,
+                "month": 11,
+                "price": 3021.6675
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2019,
+                "month": 12,
+                "price": 2647.5
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2020,
+                "month": 1,
+                "price": 2363.3333333333335
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2020,
+                "month": 2,
+                "price": 2451.25
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2020,
+                "month": 3,
+                "price": 2646.1099999999997
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2021,
+                "month": 1,
+                "price": 50.52125
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2021,
+                "month": 2,
+                "price": 57.262307692307694
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2021,
+                "month": 3,
+                "price": 57.516
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2021,
+                "month": 4,
+                "price": 55.92823529411765
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2021,
+                "month": 5,
+                "price": 53.71
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2021,
+                "month": 6,
+                "price": 55.415333333333336
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2021,
+                "month": 7,
+                "price": 56.589444444444446
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2021,
+                "month": 8,
+                "price": 55.223333333333336
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2021,
+                "month": 9,
+                "price": 56.19210526315789
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2021,
+                "month": 10,
+                "price": 55.43375
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2021,
+                "month": 11,
+                "price": 55.039375
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2021,
+                "month": 12,
+                "price": 54.59916666666666
+            }
+        ],
+        "total_annual_production": [
+            {
+                "Item": "Potatoes",
+                "Year": 2006,
+                "Value": 62924182.0,
+                "production_change": null
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2007,
+                "Value": 47535986.0,
+                "production_change": -15388196.0
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2008,
+                "Value": 97494450.0,
+                "production_change": 49958464.0
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2009,
+                "Value": 75705399.0,
+                "production_change": -21789051.0
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2010,
+                "Value": 76793925.0,
+                "production_change": 1088526.0
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2011,
+                "Value": 72369261.0,
+                "production_change": -4424664.0
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2012,
+                "Value": 97853430.0,
+                "production_change": 25484169.0
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2013,
+                "Value": 72185466.0,
+                "production_change": -25667964.0
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2014,
+                "Value": 65880010.0,
+                "production_change": -6305456.0
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2015,
+                "Value": 69566170.0,
+                "production_change": 3686160.0
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2016,
+                "Value": 40907616.620000005,
+                "production_change": -28658553.379999995
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2017,
+                "Value": 62201510.0,
+                "production_change": 21293893.379999995
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2018,
+                "Value": 84776541.72,
+                "production_change": 22575031.72
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2019,
+                "Value": 73115104.0,
+                "production_change": -11661437.719999999
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2020,
+                "Value": 17132368.0,
+                "production_change": -55982736.0
+            },
+            {
+                "Item": "Potatoes",
+                "Year": 2021,
+                "Value": 426033520.0,
+                "production_change": 408901152.0
+            }
+        ],
+        "price_volatility": [
+            {
+                "Item": "Potatoes",
+                "year": 2006,
+                "price_std_dev": 473.39382728658745
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2007,
+                "price_std_dev": 281.60264276964745
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2008,
+                "price_std_dev": 369.6044071913656
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2009,
+                "price_std_dev": 495.40625794095183
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2010,
+                "price_std_dev": 454.36306526163185
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2011,
+                "price_std_dev": 487.2363208686428
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2012,
+                "price_std_dev": 545.6198086357664
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2013,
+                "price_std_dev": 317.1449319104556
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2014,
+                "price_std_dev": 353.3721861286492
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2015,
+                "price_std_dev": 741.5641067270614
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2016,
+                "price_std_dev": 689.0954628614339
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2017,
+                "price_std_dev": 722.0350436105218
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2018,
+                "price_std_dev": 1097.727578699832
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2019,
+                "price_std_dev": 949.0268478529939
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2020,
+                "price_std_dev": 632.634128530052
+            },
+            {
+                "Item": "Potatoes",
+                "year": 2021,
+                "price_std_dev": 13.975072593031747
+            }
+        ],
+        "annual_production_change": [
+            {
+                "Year": 2006,
+                "production_change": null
+            },
+            {
+                "Year": 2007,
+                "production_change": -15388196.0
+            },
+            {
+                "Year": 2008,
+                "production_change": 49958464.0
+            },
+            {
+                "Year": 2009,
+                "production_change": -21789051.0
+            },
+            {
+                "Year": 2010,
+                "production_change": 1088526.0
+            },
+            {
+                "Year": 2011,
+                "production_change": -4424664.0
+            },
+            {
+                "Year": 2012,
+                "production_change": 25484169.0
+            },
+            {
+                "Year": 2013,
+                "production_change": -25667964.0
+            },
+            {
+                "Year": 2014,
+                "production_change": -6305456.0
+            },
+            {
+                "Year": 2015,
+                "production_change": 3686160.0
+            },
+            {
+                "Year": 2016,
+                "production_change": -28658553.379999995
+            },
+            {
+                "Year": 2017,
+                "production_change": 21293893.379999995
+            },
+            {
+                "Year": 2018,
+                "production_change": 22575031.72
+            },
+            {
+                "Year": 2019,
+                "production_change": -11661437.719999999
+            },
+            {
+                "Year": 2020,
+                "production_change": -55982736.0
+            },
+            {
+                "Year": 2021,
+                "production_change": 408901152.0
+            }
+        ]
+    },
+    "Rice": {
+        "average_monthly_price": [
+            {
+                "Item": "Rice",
+                "year": 2018,
+                "month": 1,
+                "price": 120.0
+            },
+            {
+                "Item": "Rice",
+                "year": 2021,
+                "month": 1,
+                "price": 91.833
+            },
+            {
+                "Item": "Rice",
+                "year": 2021,
+                "month": 2,
+                "price": 105.63333333333334
+            },
+            {
+                "Item": "Rice",
+                "year": 2021,
+                "month": 3,
+                "price": 94.58071428571428
+            },
+            {
+                "Item": "Rice",
+                "year": 2021,
+                "month": 4,
+                "price": 97.86578947368422
+            },
+            {
+                "Item": "Rice",
+                "year": 2021,
+                "month": 5,
+                "price": 96.47928571428572
+            },
+            {
+                "Item": "Rice",
+                "year": 2021,
+                "month": 6,
+                "price": 98.179375
+            },
+            {
+                "Item": "Rice",
+                "year": 2021,
+                "month": 7,
+                "price": 100.01076923076923
+            },
+            {
+                "Item": "Rice",
+                "year": 2021,
+                "month": 8,
+                "price": 97.84388888888888
+            },
+            {
+                "Item": "Rice",
+                "year": 2021,
+                "month": 9,
+                "price": 98.92666666666666
+            },
+            {
+                "Item": "Rice",
+                "year": 2021,
+                "month": 10,
+                "price": 98.381875
+            },
+            {
+                "Item": "Rice",
+                "year": 2021,
+                "month": 11,
+                "price": 106.45214285714285
+            },
+            {
+                "Item": "Rice",
+                "year": 2021,
+                "month": 12,
+                "price": 99.66000000000001
+            }
+        ],
+        "total_annual_production": [
+            {
+                "Item": "Rice",
+                "Year": 2018,
+                "Value": 181938.0,
+                "production_change":null
+            },
+            {
+                "Item": "Rice",
+                "Year": 2021,
+                "Value": 49477248.0,
+                "production_change": 49295310.0
+            }
+        ],
+        "price_volatility": [
+            {
+                "Item": "Rice",
+                "year": 2018,
+                "price_std_dev": 0.0
+            },
+            {
+                "Item": "Rice",
+                "year": 2021,
+                "price_std_dev": 12.043531962640829
+            }
+        ],
+        "annual_production_change": [
+            {
+                "Year": 2018,
+                "production_change": null
+            },
+            {
+                "Year": 2021,
+                "production_change": 49295310.0
+            }
+        ]
+    },
+    "Sorghum": {
+        "average_monthly_price": [
+            {
+                "Item": "Sorghum",
+                "year": 2006,
+                "month": 1,
+                "price": 1600.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2006,
+                "month": 2,
+                "price": 1953.3333333333333
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2006,
+                "month": 3,
+                "price": 1788.5833333333333
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2006,
+                "month": 4,
+                "price": 1800.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2006,
+                "month": 5,
+                "price": 1522.9350000000002
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2006,
+                "month": 6,
+                "price": 1506.7633333333333
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2006,
+                "month": 7,
+                "price": 1450.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2006,
+                "month": 10,
+                "price": 2133.33
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2006,
+                "month": 11,
+                "price": 1654.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2006,
+                "month": 12,
+                "price": 1638.75
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2007,
+                "month": 1,
+                "price": 1677.2699999999998
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2007,
+                "month": 2,
+                "price": 1849.735
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2007,
+                "month": 3,
+                "price": 1651.3566666666666
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2007,
+                "month": 4,
+                "price": 1721.05
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2007,
+                "month": 5,
+                "price": 1438.0999999999997
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2007,
+                "month": 6,
+                "price": 1443.2233333333334
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2007,
+                "month": 7,
+                "price": 1527.37
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2007,
+                "month": 8,
+                "price": 1818.5900000000001
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2007,
+                "month": 9,
+                "price": 1663.6000000000001
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2007,
+                "month": 10,
+                "price": 1450.1425
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2007,
+                "month": 11,
+                "price": 1481.6675000000002
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2007,
+                "month": 12,
+                "price": 1532.54
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2008,
+                "month": 1,
+                "price": 1596.58
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2008,
+                "month": 2,
+                "price": 1820.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2008,
+                "month": 3,
+                "price": 1350.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2008,
+                "month": 4,
+                "price": 1992.425
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2008,
+                "month": 5,
+                "price": 2297.62
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2008,
+                "month": 6,
+                "price": 2292.5
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2008,
+                "month": 7,
+                "price": 1911.905
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2008,
+                "month": 8,
+                "price": 2086.905
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2008,
+                "month": 9,
+                "price": 1825.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2008,
+                "month": 10,
+                "price": 2372.2233333333334
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2008,
+                "month": 11,
+                "price": 2441.875
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2008,
+                "month": 12,
+                "price": 2291.6666666666665
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2009,
+                "month": 1,
+                "price": 2567.3333333333335
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2009,
+                "month": 2,
+                "price": 2632.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2009,
+                "month": 3,
+                "price": 2750.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2009,
+                "month": 4,
+                "price": 2933.3350000000005
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2009,
+                "month": 5,
+                "price": 2898.25
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2009,
+                "month": 6,
+                "price": 2800.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2009,
+                "month": 7,
+                "price": 2800.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2009,
+                "month": 8,
+                "price": 3176.5
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2009,
+                "month": 9,
+                "price": 2800.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2009,
+                "month": 10,
+                "price": 2786.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2009,
+                "month": 11,
+                "price": 2846.6666666666665
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2009,
+                "month": 12,
+                "price": 4000.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2010,
+                "month": 1,
+                "price": 2883.75
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2010,
+                "month": 2,
+                "price": 3106.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2010,
+                "month": 3,
+                "price": 2671.25
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2010,
+                "month": 4,
+                "price": 2772.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2010,
+                "month": 5,
+                "price": 2985.75
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2010,
+                "month": 6,
+                "price": 2746.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2010,
+                "month": 7,
+                "price": 3730.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2010,
+                "month": 8,
+                "price": 2625.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2010,
+                "month": 9,
+                "price": 3125.3333333333335
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2010,
+                "month": 10,
+                "price": 1994.5
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2010,
+                "month": 11,
+                "price": 2175.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2010,
+                "month": 12,
+                "price": 2414.5
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2011,
+                "month": 1,
+                "price": 2429.3333333333335
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2011,
+                "month": 2,
+                "price": 2250.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2011,
+                "month": 3,
+                "price": 2973.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2011,
+                "month": 4,
+                "price": 2888.75
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2011,
+                "month": 5,
+                "price": 3077.6666666666665
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2011,
+                "month": 6,
+                "price": 3791.6666666666665
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2011,
+                "month": 7,
+                "price": 4203.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2011,
+                "month": 8,
+                "price": 3156.6666666666665
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2011,
+                "month": 9,
+                "price": 3200.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2011,
+                "month": 10,
+                "price": 4275.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2011,
+                "month": 11,
+                "price": 4097.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2011,
+                "month": 12,
+                "price": 3645.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2012,
+                "month": 1,
+                "price": 3850.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2012,
+                "month": 2,
+                "price": 3512.6666666666665
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2012,
+                "month": 3,
+                "price": 3316.6
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2012,
+                "month": 4,
+                "price": 3245.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2012,
+                "month": 5,
+                "price": 3500.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2012,
+                "month": 6,
+                "price": 3666.6666666666665
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2012,
+                "month": 7,
+                "price": 3624.3333333333335
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2012,
+                "month": 8,
+                "price": 3703.25
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2012,
+                "month": 10,
+                "price": 4500.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2012,
+                "month": 11,
+                "price": 3900.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2012,
+                "month": 12,
+                "price": 3700.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2013,
+                "month": 1,
+                "price": 4050.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2013,
+                "month": 2,
+                "price": 3850.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2013,
+                "month": 3,
+                "price": 4251.333333333333
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2013,
+                "month": 4,
+                "price": 3813.75
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2013,
+                "month": 5,
+                "price": 3816.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2013,
+                "month": 6,
+                "price": 4016.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2013,
+                "month": 7,
+                "price": 3786.6666666666665
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2013,
+                "month": 8,
+                "price": 3537.5
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2013,
+                "month": 9,
+                "price": 3648.25
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2013,
+                "month": 10,
+                "price": 5078.5
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2013,
+                "month": 11,
+                "price": 3600.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2013,
+                "month": 12,
+                "price": 3415.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2014,
+                "month": 1,
+                "price": 5400.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2014,
+                "month": 2,
+                "price": 3748.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2014,
+                "month": 3,
+                "price": 3839.375
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2014,
+                "month": 4,
+                "price": 4950.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2014,
+                "month": 5,
+                "price": 4484.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2014,
+                "month": 6,
+                "price": 4825.666666666667
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2014,
+                "month": 7,
+                "price": 3795.236666666666
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2014,
+                "month": 8,
+                "price": 4447.5
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2014,
+                "month": 9,
+                "price": 3600.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2014,
+                "month": 10,
+                "price": 3800.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2014,
+                "month": 11,
+                "price": 3901.6666666666665
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2014,
+                "month": 12,
+                "price": 4330.953333333334
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2015,
+                "month": 1,
+                "price": 4494.333333333333
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2015,
+                "month": 2,
+                "price": 3900.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2015,
+                "month": 3,
+                "price": 4721.666666666667
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2015,
+                "month": 4,
+                "price": 4050.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2015,
+                "month": 5,
+                "price": 3631.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2015,
+                "month": 6,
+                "price": 3675.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2015,
+                "month": 7,
+                "price": 3544.4466666666667
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2015,
+                "month": 8,
+                "price": 4250.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2015,
+                "month": 9,
+                "price": 4058.4375
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2015,
+                "month": 10,
+                "price": 3679.75
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2015,
+                "month": 11,
+                "price": 3342.6666666666665
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2015,
+                "month": 12,
+                "price": 4022.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2016,
+                "month": 1,
+                "price": 3295.75
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2016,
+                "month": 2,
+                "price": 3340.75
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2016,
+                "month": 3,
+                "price": 3855.5
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2016,
+                "month": 4,
+                "price": 3600.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2016,
+                "month": 5,
+                "price": 4275.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2016,
+                "month": 6,
+                "price": 3277.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2016,
+                "month": 7,
+                "price": 3844.595
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2016,
+                "month": 8,
+                "price": 3762.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2016,
+                "month": 9,
+                "price": 3667.3333333333335
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2016,
+                "month": 10,
+                "price": 3931.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2016,
+                "month": 11,
+                "price": 4336.666666666667
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2016,
+                "month": 12,
+                "price": 4115.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2017,
+                "month": 1,
+                "price": 4006.6666666666665
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2017,
+                "month": 2,
+                "price": 4047.5
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2017,
+                "month": 3,
+                "price": 4535.666666666667
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2017,
+                "month": 4,
+                "price": 5575.833333333333
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2017,
+                "month": 5,
+                "price": 5238.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2017,
+                "month": 6,
+                "price": 5667.333333333333
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2017,
+                "month": 7,
+                "price": 5950.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2017,
+                "month": 8,
+                "price": 6120.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2017,
+                "month": 9,
+                "price": 5244.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2017,
+                "month": 10,
+                "price": 5518.374
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2017,
+                "month": 11,
+                "price": 4878.666666666667
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2017,
+                "month": 12,
+                "price": 4950.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2018,
+                "month": 1,
+                "price": 5020.666666666667
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2018,
+                "month": 2,
+                "price": 5360.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2018,
+                "month": 3,
+                "price": 3625.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2018,
+                "month": 4,
+                "price": 4700.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2018,
+                "month": 5,
+                "price": 5126.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2018,
+                "month": 6,
+                "price": 5041.666666666667
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2018,
+                "month": 7,
+                "price": 4705.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2018,
+                "month": 8,
+                "price": 4054.25
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2018,
+                "month": 9,
+                "price": 4051.875
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2018,
+                "month": 10,
+                "price": 3550.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2018,
+                "month": 11,
+                "price": 3994.375
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2018,
+                "month": 12,
+                "price": 4348.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2019,
+                "month": 1,
+                "price": 4472.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2019,
+                "month": 2,
+                "price": 4565.833333333333
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2019,
+                "month": 3,
+                "price": 4006.6666666666665
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2019,
+                "month": 4,
+                "price": 4769.375
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2019,
+                "month": 5,
+                "price": 4722.2
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2019,
+                "month": 6,
+                "price": 4800.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2019,
+                "month": 7,
+                "price": 5153.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2019,
+                "month": 8,
+                "price": 4850.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2019,
+                "month": 9,
+                "price": 4858.5
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2019,
+                "month": 10,
+                "price": 4633.333333333333
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2019,
+                "month": 11,
+                "price": 4450.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2019,
+                "month": 12,
+                "price": 4680.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2020,
+                "month": 1,
+                "price": 4927.083333333333
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2020,
+                "month": 2,
+                "price": 4775.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2020,
+                "month": 3,
+                "price": 3977.7766666666666
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2020,
+                "month": 8,
+                "price": 84.0
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2021,
+                "month": 2,
+                "price": 52.666000000000004
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2021,
+                "month": 3,
+                "price": 51.115
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2021,
+                "month": 4,
+                "price": 67.381875
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2021,
+                "month": 5,
+                "price": 62.49222222222222
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2021,
+                "month": 6,
+                "price": 58.62625
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2021,
+                "month": 7,
+                "price": 57.15562499999999
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2021,
+                "month": 8,
+                "price": 63.31454545454546
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2021,
+                "month": 9,
+                "price": 64.8725
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2021,
+                "month": 10,
+                "price": 68.3325
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2021,
+                "month": 11,
+                "price": 83.27571428571429
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2021,
+                "month": 12,
+                "price": 70.0
+            }
+        ],
+        "total_annual_production": [
+            {
+                "Item": "Sorghum",
+                "Year": 2006,
+                "Value": 6061180.0,
+                "production_change": null
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2007,
+                "Value": 9371670.0,
+                "production_change": 3310490.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2008,
+                "Value": 4416606.0,
+                "production_change": -4955064.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2009,
+                "Value": 7503003.0,
+                "production_change": 3086397.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2010,
+                "Value": 13104795.0,
+                "production_change": 5601792.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2011,
+                "Value": 15971134.0,
+                "production_change": 2866339.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2012,
+                "Value": 12334001.0,
+                "production_change": -3637133.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2013,
+                "Value": 13202178.0,
+                "production_change": 868177.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2014,
+                "Value": 11582281.0,
+                "production_change": -1619897.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2015,
+                "Value": 13007742.0,
+                "production_change": 1425461.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2016,
+                "Value": 12935580.0,
+                "production_change": -72162.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2017,
+                "Value": 12058406.0,
+                "production_change": -877174.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2018,
+                "Value": 16178805.0,
+                "production_change": 4120399.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2019,
+                "Value": 21067410.0,
+                "production_change": 4888605.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2020,
+                "Value": 6038978.0,
+                "production_change": -15028432.0
+            },
+            {
+                "Item": "Sorghum",
+                "Year": 2021,
+                "Value": 38334346.0,
+                "production_change": 32295368.0
+            }
+        ],
+        "price_volatility": [
+            {
+                "Item": "Sorghum",
+                "year": 2006,
+                "price_std_dev": 393.188109193534
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2007,
+                "price_std_dev": 330.47838801475575
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2008,
+                "price_std_dev": 481.9825082121756
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2009,
+                "price_std_dev": 432.15623915849125
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2010,
+                "price_std_dev": 702.3079934225665
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2011,
+                "price_std_dev": 846.8393187957249
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2012,
+                "price_std_dev": 467.0138403395811
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2013,
+                "price_std_dev": 882.4192058860187
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2014,
+                "price_std_dev": 1029.6540483459191
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2015,
+                "price_std_dev": 862.8328812447652
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2016,
+                "price_std_dev": 750.3997266830145
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2017,
+                "price_std_dev": 1114.1723622776929
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2018,
+                "price_std_dev": 1252.9651583677569
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2019,
+                "price_std_dev": 935.8039651853541
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2020,
+                "price_std_dev": 1666.6119026157053
+            },
+            {
+                "Item": "Sorghum",
+                "year": 2021,
+                "price_std_dev": 20.364401948303044
+            }
+        ],
+        "annual_production_change": [
+            {
+                "Year": 2006,
+                "production_change": null
+            },
+            {
+                "Year": 2007,
+                "production_change": 3310490.0
+            },
+            {
+                "Year": 2008,
+                "production_change": -4955064.0
+            },
+            {
+                "Year": 2009,
+                "production_change": 3086397.0
+            },
+            {
+                "Year": 2010,
+                "production_change": 5601792.0
+            },
+            {
+                "Year": 2011,
+                "production_change": 2866339.0
+            },
+            {
+                "Year": 2012,
+                "production_change": -3637133.0
+            },
+            {
+                "Year": 2013,
+                "production_change": 868177.0
+            },
+            {
+                "Year": 2014,
+                "production_change": -1619897.0
+            },
+            {
+                "Year": 2015,
+                "production_change": 1425461.0
+            },
+            {
+                "Year": 2016,
+                "production_change": -72162.0
+            },
+            {
+                "Year": 2017,
+                "production_change": -877174.0
+            },
+            {
+                "Year": 2018,
+                "production_change": 4120399.0
+            },
+            {
+                "Year": 2019,
+                "production_change": 4888605.0
+            },
+            {
+                "Year": 2020,
+                "production_change": -15028432.0
+            },
+            {
+                "Year": 2021,
+                "production_change": 32295368.0
+            }
+        ]
+    },
+    "Spinach": {
+        "average_monthly_price": [
+            {
+                "Item": "Spinach",
+                "year": 2021,
+                "month": 1,
+                "price": 20.5
+            },
+            {
+                "Item": "Spinach",
+                "year": 2021,
+                "month": 3,
+                "price": 23.285714285714285
+            },
+            {
+                "Item": "Spinach",
+                "year": 2021,
+                "month": 5,
+                "price": 29.5
+            },
+            {
+                "Item": "Spinach",
+                "year": 2021,
+                "month": 6,
+                "price": 33.857142857142854
+            },
+            {
+                "Item": "Spinach",
+                "year": 2021,
+                "month": 7,
+                "price": 30.857142857142858
+            },
+            {
+                "Item": "Spinach",
+                "year": 2021,
+                "month": 8,
+                "price": 32.6
+            }
+        ],
+        "total_annual_production": [
+            {
+                "Item": "Spinach",
+                "Year": 2021,
+                "Value": 12977995.32,
+                "production_change":null
+            }
+        ],
+        "price_volatility": [
+            {
+                "Item": "Spinach",
+                "year": 2021,
+                "price_std_dev": 9.085265878044869
+            }
+        ],
+        "annual_production_change": [
+            {
+                "Year": 2021,
+                "production_change": null
+            }
+        ]
+    },
+    "Tomatoes": {
+        "average_monthly_price": [
+            {
+                "Item": "Tomatoes",
+                "year": 2020,
+                "month": 8,
+                "price": 58.0
+            },
+            {
+                "Item": "Tomatoes",
+                "year": 2021,
+                "month": 1,
+                "price": 2661.3333333333335
+            },
+            {
+                "Item": "Tomatoes",
+                "year": 2021,
+                "month": 2,
+                "price": 3573.125
+            },
+            {
+                "Item": "Tomatoes",
+                "year": 2021,
+                "month": 3,
+                "price": 3378.5
+            },
+            {
+                "Item": "Tomatoes",
+                "year": 2021,
+                "month": 4,
+                "price": 4379.5
+            },
+            {
+                "Item": "Tomatoes",
+                "year": 2021,
+                "month": 5,
+                "price": 4522.444444444444
+            },
+            {
+                "Item": "Tomatoes",
+                "year": 2021,
+                "month": 6,
+                "price": 3790.777777777778
+            },
+            {
+                "Item": "Tomatoes",
+                "year": 2021,
+                "month": 7,
+                "price": 3261.5454545454545
+            },
+            {
+                "Item": "Tomatoes",
+                "year": 2021,
+                "month": 8,
+                "price": 3157.3333333333335
+            },
+            {
+                "Item": "Tomatoes",
+                "year": 2021,
+                "month": 9,
+                "price": 3836.75
+            },
+            {
+                "Item": "Tomatoes",
+                "year": 2021,
+                "month": 10,
+                "price": 3628.5
+            },
+            {
+                "Item": "Tomatoes",
+                "year": 2021,
+                "month": 11,
+                "price": 3203.573
+            },
+            {
+                "Item": "Tomatoes",
+                "year": 2021,
+                "month": 12,
+                "price": 3546.0
+            }
+        ],
+        "total_annual_production": [
+            {
+                "Item": "Tomatoes",
+                "Year": 2020,
+                "Value": 1375265.22,
+                "production_change": null
+            },
+            {
+                "Item": "Tomatoes",
+                "Year": 2021,
+                "Value": 106571311.0,
+                "production_change": 105196045.78
+            }
+        ],
+        "price_volatility": [
+            {
+                "Item": "Tomatoes",
+                "year": 2020,
+                "price_std_dev": 0.0
+            },
+            {
+                "Item": "Tomatoes",
+                "year": 2021,
+                "price_std_dev": 1190.1496003296877
+            }
+        ],
+        "annual_production_change": [
+            {
+                "Year": 2020,
+                "production_change": null
+            },
+            {
+                "Year": 2021,
+                "production_change": 105196045.78
+            }
+        ]
+    }
+}
